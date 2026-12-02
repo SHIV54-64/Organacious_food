@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Review your Organacious Food order, add delivery details, and choose a payment method."
+    />
+    <title>Checkout | Organacious Food</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/organacious-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/checkout.css" />
+    <script src="assets/js/checkout.js" defer></script>
+  </head>
+  <body class="checkout-page">
+    <div class="checkout-shell">
+      <header class="checkout-header">
+        <a class="logo" href="index.html" aria-label="Organacious Food home">
+          <img class="logo__icon" src="assets/images/organacious-mark.svg" alt="" />
+          <span>
+            <strong>Organacious</strong>
+            <small>Food</small>
+          </span>
+        </a>
+        <a class="checkout-back" href="index.html#products">
+          <span aria-hidden="true">←</span> Continue shopping
+        </a>
+      </header>
+
+      <main class="checkout-main">
+        <div class="checkout-heading">
+          <span class="eyebrow">Fresh food, on its way</span>
+          <h1>Complete your order</h1>
+          <p id="checkoutGreeting">Review your items and delivery details.</p>
+        </div>
+
+        <p id="checkoutError" class="checkout-error" role="alert" hidden></p>
+
+        <section id="emptyCheckout" class="checkout-empty" hidden>
+          <h2>Your cart is empty</h2>
+          <p>Add a few fresh favorites before checking out.</p>
+          <a class="btn btn--primary" href="index.html#products">Browse products</a>
+        </section>
+
+        <div id="checkoutLayout" class="checkout-layout" hidden>
+          <form id="checkoutForm" class="checkout-form">
+            <section class="checkout-card">
+              <div class="checkout-section-heading">
+                <span>01</span>
+                <div>
+                  <h2>Contact details</h2>
+                  <p>We will use these details for your delivery.</p>
+                </div>
+              </div>
+              <div class="checkout-fields">
+                <label>
+                  Full name
+                  <input
+                    name="fullName"
+                    type="text"
+                    autocomplete="name"
+                    maxlength="80"
+                    required
+                  />
+                </label>
+                <label>
+                  Account email
+                  <input name="email" type="email" autocomplete="email" readonly />
+                </label>
+                <label class="field-full">
+                  Mobile number
+                  <input
+                    name="phone"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    placeholder="+91 98765 43210"
+                    pattern="(?:\+91[\s-]?)?[6-9][0-9]{9}"
+                    maxlength="16"
+                    required
+                  />
+                </label>
+              </div>
+            </section>
+
+            <section class="checkout-card">
+              <div class="checkout-section-heading">
+                <span>02</span>
+                <div>
+                  <h2>Delivery address</h2>
+                  <p>Enter the address where you would like your order delivered.</p>
+                </div>
+              </div>
+              <div class="checkout-fields">
+                <label class="field-full">
+                  Street address
+                  <input
+                    name="addressLine"
+                    type="text"
+                    autocomplete="address-line1"
+                    maxlength="200"
+                    required
+                  />
+                </label>
+                <label class="field-full">
+                  Apartment, suite, etc. <span>(optional)</span>
+                  <input
+                    name="apartment"
+                    type="text"
+                    autocomplete="address-line2"
+                    maxlength="100"
+                  />
+                </label>
+                <label>
+                  City
+                  <input
+                    name="city"
+                    type="text"
+                    autocomplete="address-level2"
+                    maxlength="80"
+                    required
+                  />
+                </label>
+                <label>
+                  State
+                  <input
+                    name="region"
+                    type="text"
+                    autocomplete="address-level1"
+                    maxlength="80"
+                    required
+                  />
+                </label>
+                <label class="field-full">
+                  PIN code
+                  <input
+                    name="postalCode"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="postal-code"
+                    pattern="[1-9][0-9]{5}"
+                    maxlength="6"
+                    required
+                  />
+                </label>
+                <label class="field-full">
+                  Delivery instructions <span>(optional)</span>
+                  <textarea
+                    name="deliveryNotes"
+                    rows="3"
+                    maxlength="300"
+                    placeholder="Gate, landmark, or preferred delivery time"
+                  ></textarea>
+                </label>
+              </div>
+            </section>
+
+            <section class="checkout-card">
+              <div class="checkout-section-heading">
+                <span>03</span>
+                <div>
+                  <h2>Payment method</h2>
+                  <p>Payment is collected when your order arrives.</p>
+                </div>
+              </div>
+              <div class="payment-options">
+                <label class="payment-option">
+                  <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="cash_on_delivery"
+                    checked
+                    required
+                  />
+                  <span>
+                    <strong>Cash on delivery</strong>
+                    <small>Pay in cash when your order is delivered.</small>
+                  </span>
+                </label>
+                <label class="payment-option">
+                  <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="upi_on_delivery"
+                  />
+                  <span>
+                    <strong>UPI on delivery</strong>
+                    <small>Pay to the delivery partner when your order arrives.</small>
+                  </span>
+                </label>
+              </div>
+              <p class="payment-note">
+                Online payments are not connected. No card or UPI transaction
+                will be taken on this page.
+              </p>
+            </section>
+
+            <p id="orderError" class="checkout-error" role="alert" hidden></p>
+            <button id="placeOrder" class="btn btn--primary place-order" type="submit">
+              Place order
+            </button>
+          </form>
+
+          <aside class="checkout-card order-summary" aria-labelledby="summaryTitle">
+            <div class="checkout-section-heading">
+              <span>04</span>
+              <div>
+                <h2 id="summaryTitle">Your order</h2>
+                <p id="itemCount">Items in your basket</p>
+              </div>
+            </div>
+            <ul id="checkoutItems" class="checkout-items"></ul>
+            <div class="summary-total">
+              <span>Order total</span>
+              <strong id="checkoutTotal">₹0</strong>
+            </div>
+            <p class="summary-footnote">
+              Your order is saved as pending until it is confirmed. Payment is
+              due on delivery.
+            </p>
+          </aside>
+        </div>
+
+        <section id="orderConfirmation" class="order-confirmation" role="status" hidden>
+          <span class="confirmation-mark" aria-hidden="true">✓</span>
+          <span class="eyebrow">Order received</span>
+          <h2>Thank you, <span id="confirmationName"></span>!</h2>
+          <p>
+            Your order request has been recorded. Keep this reference for your
+            records:
+          </p>
+          <strong id="confirmationId" class="confirmation-id"></strong>
+          <p id="confirmationPayment"></p>
+          <a class="btn btn--primary" href="index.html">Continue shopping</a>
+        </section>
+      </main>
+
+      <footer class="checkout-footer">
+        <span>Organacious Food</span>
+        <span>Secure checkout · Prices in Indian rupees</span>
+      </footer>
+    </div>
+  </body>
+</html>

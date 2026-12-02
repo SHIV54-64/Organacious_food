@@ -1,0 +1,1280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Organacious Food delivers fresh, organic, healthy groceries, meals, and recipes with premium farm-to-home care."
+    />
+    <meta
+      name="keywords"
+      content="organic food, fresh vegetables, healthy meals, organic grocery delivery, Organacious Food"
+    />
+    <meta name="author" content="Organacious Food" />
+    <title>Organacious Food | Fresh Organic Healthy Delivered with Love</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="assets/images/organacious-mark.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script type="module" src="assets/js/site-auth.js"></script>
+  </head>
+  <body class="auth-pending">
+    <div class="auth-loading" id="authLoading" role="status" aria-live="polite">
+      <img
+        class="auth-loading__mark"
+        src="assets/images/organacious-mark.svg"
+        alt=""
+      />
+      <p id="authStatus">Checking your session…</p>
+    </div>
+    <div class="loader" id="loader" aria-label="Loading Organacious Food">
+      <img class="loader__mark" src="assets/images/organacious-mark.svg" alt="" />
+      <div class="loader__bar"><span></span></div>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="site-header" id="siteHeader">
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="logo" href="#home" aria-label="Organacious Food home">
+          <img class="logo__icon" src="assets/images/organacious-mark.svg" alt="" />
+          <span>
+            <strong>Organacious</strong>
+            <small>Food</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions" aria-label="Account and shopping actions">
+          <button class="icon-btn" id="searchOpen" aria-label="Search products">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="m21 21-4.3-4.3m1.3-5.2a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="icon-btn"
+            id="darkToggle"
+            aria-label="Toggle dark mode"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3a7 7 0 1 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+          <a
+            class="account-chip"
+            href="profile.html"
+            aria-label="Open your profile"
+          >
+            <span
+              class="account-avatar"
+              id="accountAvatar"
+              aria-hidden="true"
+            ></span>
+            <span
+              class="account-name"
+              id="accountName"
+              aria-live="polite"
+            ></span>
+          </a>
+          <button
+            class="auth-nav-button"
+            id="logoutButton"
+            type="button"
+            aria-label="Log out"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M10 17l5-5-5-5m5 5H3m9-9h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7"
+              />
+            </svg>
+            <span>Log out</span>
+          </button>
+          <button
+            class="icon-btn badge-btn"
+            id="wishlistButton"
+            aria-label="Open wishlist"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"
+              />
+            </svg>
+            <span id="wishlistCount">0</span>
+          </button>
+          <button
+            class="icon-btn badge-btn"
+            id="cartOpen"
+            aria-label="Open shopping cart"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M6 6h15l-1.5 8.5H8L6 3H3m6 16.5a.5.5 0 1 0 0 1 .5.5 0 0 0 0-1Zm9 0a.5.5 0 1 0 0 1 .5.5 0 0 0 0-1Z"
+              />
+            </svg>
+            <span id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="leaf leaf--one"></div>
+        <div class="leaf leaf--two"></div>
+        <div class="leaf leaf--three"></div>
+
+        <div class="container hero__grid">
+          <div class="hero__content reveal slide-right">
+            <span class="eyebrow">Premium organic market</span>
+            <h1>Organacious Food</h1>
+            <p class="hero__tagline">
+              Fresh &bull; Organic &bull; Healthy &bull; Delivered with Love
+            </p>
+            <p class="hero__copy">
+              Handpicked produce, nourishing pantry staples, and chef-loved
+              organic meals delivered from trusted farms to your table.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary ripple" href="#products">Order Now</a>
+              <a class="btn btn--ghost ripple" href="#categories"
+                >Explore Menu</a
+              >
+            </div>
+            <div class="hero__proof">
+              <div>
+                <strong>4.9/5</strong>
+                <span>Customer rating</span>
+              </div>
+              <div>
+                <strong>25k+</strong>
+                <span>Happy families</span>
+              </div>
+              <div>
+                <strong>2 hrs</strong>
+                <span>Express delivery</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal zoom">
+            <div class="discount-banner">30% off first organic box</div>
+            <img
+              src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85"
+              alt="Fresh organic fruits and vegetables in a market basket"
+              loading="eager"
+            />
+            <div class="organic-badge">
+              <span>Certified</span>
+              <strong>Organic</strong>
+            </div>
+            <div class="rating-card glass">
+              <span class="stars">★★★★★</span>
+              <strong>Loved by wellness-first homes</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="container about__grid">
+          <div class="about__image reveal slide-left">
+            <img
+              src="https://images.unsplash.com/photo-1597362925123-77861d3fbac7?auto=format&fit=crop&w=1000&q=85"
+              alt="Organic farmers holding fresh vegetables"
+              loading="lazy"
+            />
+            <div class="floating-card glass">
+              <strong>Since 2014</strong>
+              <span>Organic-first supply chain</span>
+            </div>
+          </div>
+          <div class="section-copy reveal slide-right">
+            <span class="eyebrow">Our story</span>
+            <h2>Pure food, thoughtful sourcing, and everyday wellness.</h2>
+            <p>
+              Organacious Food partners with responsible growers, small farms,
+              and nutrition-led kitchens to bring clean, seasonal food into
+              modern homes.
+            </p>
+            <div class="mission-grid">
+              <article>
+                <h3>Mission</h3>
+                <p>
+                  Make premium organic food effortless, transparent, and joyful.
+                </p>
+              </article>
+              <article>
+                <h3>Vision</h3>
+                <p>
+                  A healthier lifestyle powered by regenerative farming and
+                  conscious delivery.
+                </p>
+              </article>
+            </div>
+            <div class="stats">
+              <div>
+                <strong data-counter="420">0</strong><span>Farm partners</span>
+              </div>
+              <div>
+                <strong data-counter="98">0</strong><span>Quality checks</span>
+              </div>
+              <div>
+                <strong data-counter="75">0</strong><span>Cities served</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section features" id="features">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Naturally better</span>
+            <h2>Everything your healthy kitchen deserves.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <span>01</span>
+              <h3>100% Organic</h3>
+              <p>Certified produce grown without synthetic shortcuts.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span>02</span>
+              <h3>Fresh Daily</h3>
+              <p>Morning harvests packed with crispness and flavor.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span>03</span>
+              <h3>Farm to Home</h3>
+              <p>Shorter routes, cleaner handling, stronger traceability.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span>04</span>
+              <h3>Chemical Free</h3>
+              <p>Strict quality controls for naturally safe food.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span>05</span>
+              <h3>Fast Delivery</h3>
+              <p>Temperature-aware delivery windows for busy lives.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span>06</span>
+              <h3>Eco Packaging</h3>
+              <p>Reusable, recyclable, and compost-minded materials.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section categories" id="categories">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Popular categories</span>
+            <h2>Shop fresh by lifestyle, pantry, and craving.</h2>
+          </div>
+          <div class="category-grid">
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?auto=format&fit=crop&w=600&q=80"
+                alt="Vegetables"
+                loading="lazy"
+              />
+              <h3>Vegetables</h3>
+              <p>Crisp greens and seasonal staples.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=600&q=80"
+                alt="Fruits"
+                loading="lazy"
+              />
+              <h3>Fruits</h3>
+              <p>Juicy, ripe, vitamin-rich picks.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=600&q=80"
+                alt="Organic dairy"
+                loading="lazy"
+              />
+              <h3>Organic Dairy</h3>
+              <p>Milk, yogurt, cheese, and cultured goodness.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=600&q=80"
+                alt="Healthy drinks"
+                loading="lazy"
+              />
+              <h3>Healthy Drinks</h3>
+              <p>Cold-pressed hydration and tonics.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1606923829579-0cb981a83e2e?auto=format&fit=crop&w=600&q=80"
+                alt="Dry fruits"
+                loading="lazy"
+              />
+              <h3>Dry Fruits</h3>
+              <p>Premium nuts, seeds, and trail mixes.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=600&q=80"
+                alt="Spices"
+                loading="lazy"
+              />
+              <h3>Spices</h3>
+              <p>Earthy aromatics from clean farms.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80"
+                alt="Bakery"
+                loading="lazy"
+              />
+              <h3>Bakery</h3>
+              <p>Wholegrain breads and fresh bakes.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=600&q=80"
+                alt="Juices"
+                loading="lazy"
+              />
+              <h3>Juices</h3>
+              <p>Bright blends with no refined sugar.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=600&q=80"
+                alt="Honey"
+                loading="lazy"
+              />
+              <h3>Honey</h3>
+              <p>Raw, floral, and naturally sweet.</p>
+            </article>
+            <article class="category-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80"
+                alt="Salads"
+                loading="lazy"
+              />
+              <h3>Salads</h3>
+              <p>Ready bowls for lighter meals.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section products" id="products">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">30 unique products</span>
+            <h2>Weekly favorites, selected for freshness.</h2>
+          </div>
+          <div
+            class="filter-bar reveal"
+            role="group"
+            aria-label="Product filters"
+          >
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="vegetables">
+              Vegetables
+            </button>
+            <button class="filter-btn" data-filter="fruits">Fruits</button>
+            <button class="filter-btn" data-filter="dairy">Dairy</button>
+            <button class="filter-btn" data-filter="pantry">Pantry</button>
+            <button class="filter-btn" data-filter="drinks">Drinks</button>
+          </div>
+          <div class="product-grid" id="productGrid">
+            <article
+              class="product-card reveal"
+              data-category="vegetables"
+              data-name="Organic Kale Basket"
+              data-price="149"
+            >
+              <button
+                class="wish-btn"
+                aria-label="Add Organic Kale Basket to wishlist"
+              >
+                ♡
+              </button>
+              <span class="discount">-18%</span>
+              <img
+                src="https://images.unsplash.com/photo-1524179091875-bf99a9a6af57?auto=format&fit=crop&w=700&q=80"
+                alt="Organic kale basket"
+                loading="lazy"
+              />
+              <div>
+                <span class="stars">★★★★★</span>
+                <h3>Organic Kale Basket</h3>
+                <p>₹149</p>
+              </div>
+              <div class="product-actions">
+                <button class="quick-view">Quick View</button
+                ><button class="add-cart">Add to Cart</button>
+              </div>
+            </article>
+            <article
+              class="product-card reveal"
+              data-category="fruits"
+              data-name="Heritage Apple Box"
+              data-price="349"
+            >
+              <button
+                class="wish-btn"
+                aria-label="Add Heritage Apple Box to wishlist"
+              >
+                ♡
+              </button>
+              <span class="discount">-12%</span>
+              <img
+                src="assets/images/apple.jpeg"
+                alt="Red organic apples"
+                loading="lazy"
+              />
+              <div>
+                <span class="stars">★★★★★</span>
+                <h3>Heritage Apple Box</h3>
+                <p>₹349</p>
+              </div>
+              <div class="product-actions">
+                <button class="quick-view">Quick View</button
+                ><button class="add-cart">Add to Cart</button>
+              </div>
+            </article>
+            <article
+              class="product-card reveal"
+              data-category="dairy"
+              data-name="Grass-Fed Whole Milk"
+              data-price="89"
+            >
+              <button
+                class="wish-btn"
+                aria-label="Add Grass-Fed Whole Milk to wishlist"
+              >
+                ♡
+              </button>
+              <span class="discount">New</span>
+              <img
+                src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=700&q=80"
+                alt="Organic milk bottle"
+                loading="lazy"
+              />
+              <div>
+                <span class="stars">★★★★☆</span>
+                <h3>Grass-Fed Whole Milk</h3>
+                <p>₹89</p>
+              </div>
+              <div class="product-actions">
+                <button class="quick-view">Quick View</button
+                ><button class="add-cart">Add to Cart</button>
+              </div>
+            </article>
+            <article
+              class="product-card reveal"
+              data-category="drinks"
+              data-name="Green Vegetable Juice"
+              data-price="129"
+            >
+              <button
+                class="wish-btn"
+                aria-label="Add Green Vegetable Juice to wishlist"
+              >
+                ♡
+              </button>
+              <span class="discount">-20%</span>
+              <img
+                src="https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=700&q=80"
+                alt="Green detox juice"
+                loading="lazy"
+              />
+              <div>
+                <span class="stars">★★★★★</span>
+                <h3>Green Vegetable Juice</h3>
+                <p>₹129</p>
+              </div>
+              <div class="product-actions">
+                <button class="quick-view">Quick View</button
+                ><button class="add-cart">Add to Cart</button>
+              </div>
+            </article>
+            <article
+              class="product-card reveal"
+              data-category="vegetables"
+              data-name="Rainbow Carrots"
+              data-price="79"
+            >
+              <button
+                class="wish-btn"
+                aria-label="Add Rainbow Carrots to wishlist"
+              >
+                ♡
+              </button>
+              <span class="discount">-15%</span>
+              <img
+                src="assets/images/carrot.jpeg"
+                alt="Rainbow carrots"
+                loading="lazy"
+              />
+              <div>
+                <span class="stars">★★★★★</span>
+                <h3>Rainbow Carrots</h3>
+                <p>₹79</p>
+              </div>
+              <div class="product-actions">
+                <button class="quick-view">Quick View</button
+                ><button class="add-cart">Add to Cart</button>
+              </div>
+            </article>
+            <article
+              class="product-card reveal"
+              data-category="fruits"
+              data-name="Mixed Citrus Fruit Pack"
+              data-price="249"
+            >
+              <button
+                class="wish-btn"
+                aria-label="Add Mixed Citrus Fruit Pack to wishlist"
+              >
+                ♡
+              </button>
+              <span class="discount">Best</span>
+              <img
+                src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=700&q=80"
+                alt="Organic citrus fruits"
+                loading="lazy"
+              />
+              <div>
+                <span class="stars">★★★★★</span>
+                <h3>Mixed Citrus Fruit Pack</h3>
+                <p>₹249</p>
+              </div>
+              <div class="product-actions">
+                <button class="quick-view">Quick View</button
+                ><button class="add-cart">Add to Cart</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="offer">
+        <div class="container offer__panel reveal">
+          <div>
+            <span class="eyebrow">Limited harvest offer</span>
+            <h2>Save 35% on the Seasonal Wellness Box</h2>
+            <p>
+              Curated produce, cold-pressed juice, raw honey, and chef-approved
+              pantry essentials.
+            </p>
+          </div>
+          <div class="countdown" id="countdown" aria-label="Offer countdown">
+            <div><strong data-days>00</strong><span>Days</span></div>
+            <div><strong data-hours>00</strong><span>Hours</span></div>
+            <div><strong data-minutes>00</strong><span>Minutes</span></div>
+            <div><strong data-seconds>00</strong><span>Seconds</span></div>
+          </div>
+          <a class="btn btn--primary ripple" href="#products">Order Box</a>
+        </div>
+      </section>
+
+      <section class="section why" id="why">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Why choose us</span>
+            <h2>Premium standards from soil to doorstep.</h2>
+          </div>
+          <div class="why-grid">
+            <article class="why-card reveal">
+              <b>✓</b>
+              <h3>Best Quality</h3>
+              <p>Every batch is taste-checked and traceable.</p>
+            </article>
+            <article class="why-card reveal">
+              <b>↗</b>
+              <h3>Fresh Delivery</h3>
+              <p>Optimized routes protect freshness and texture.</p>
+            </article>
+            <article class="why-card reveal">
+              <b>◎</b>
+              <h3>Trusted Farmers</h3>
+              <p>Long-term relationships with ethical growers.</p>
+            </article>
+            <article class="why-card reveal">
+              <b>✦</b>
+              <h3>Natural Ingredients</h3>
+              <p>No unnecessary additives or artificial colors.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section recipes" id="recipes">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Healthy recipes</span>
+            <h2>Cook beautifully with seasonal ingredients.</h2>
+          </div>
+          <div class="recipe-grid">
+            <article class="recipe-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
+                alt="Green goddess salad"
+                loading="lazy"
+              />
+              <div>
+                <span>20 min • Easy • 320 cal</span>
+                <h3>Green Goddess Market Salad</h3>
+                <button>Read More</button>
+              </div>
+            </article>
+            <article class="recipe-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80"
+                alt="Vegetable grain bowl"
+                loading="lazy"
+              />
+              <div>
+                <span>35 min • Medium • 480 cal</span>
+                <h3>Harvest Grain Bowl</h3>
+                <button>Read More</button>
+              </div>
+            </article>
+            <article class="recipe-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80"
+                alt="Organic breakfast toast"
+                loading="lazy"
+              />
+              <div>
+                <span>15 min • Easy • 290 cal</span>
+                <h3>Avocado Honey Toast</h3>
+                <button>Read More</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="testimonials">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Customer reviews</span>
+            <h2>Trusted by families who care about food.</h2>
+          </div>
+          <div class="testimonial-slider reveal" id="testimonialSlider">
+            <article class="testimonial active">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80"
+                alt="Customer Maya"
+                loading="lazy"
+              />
+              <p>
+                "The quality feels restaurant-level, but it fits our weekly
+                family routine. The greens arrive unbelievably fresh."
+              </p>
+              <span class="stars">★★★★★</span><strong>Maya Kapoor</strong>
+            </article>
+            <article class="testimonial">
+              <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80"
+                alt="Customer Daniel"
+                loading="lazy"
+              />
+              <p>
+                "Clean packaging, reliable delivery, and the best citrus box I
+                have had from an online grocery brand."
+              </p>
+              <span class="stars">★★★★★</span><strong>Daniel Reed</strong>
+            </article>
+            <article class="testimonial">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80"
+                alt="Customer Aisha"
+                loading="lazy"
+              />
+              <p>
+                "The recipes make healthy cooking feel elegant instead of
+                complicated. Organacious is now our pantry ritual."
+              </p>
+              <span class="stars">★★★★★</span><strong>Aisha Menon</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Gallery</span>
+            <h2>Freshness you can see before you taste.</h2>
+          </div>
+          <div class="masonry">
+            <img
+              class="reveal"
+              src="https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&fit=crop&w=700&q=80"
+              alt="Healthy organic bowl"
+              loading="lazy"
+            />
+            <img
+              class="reveal tall"
+              src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=700&q=80"
+              alt="Fresh farm tomatoes"
+              loading="lazy"
+            />
+            <img
+              class="reveal"
+              src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=700&q=80"
+              alt="Fruit breakfast bowl"
+              loading="lazy"
+            />
+            <img
+              class="reveal tall"
+              src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=80"
+              alt="Fresh cooking ingredients"
+              loading="lazy"
+            />
+            <img
+              class="reveal"
+              src="https://images.unsplash.com/photo-1506368249639-73a05d6f6488?auto=format&fit=crop&w=700&q=80"
+              alt="Organic grocery basket"
+              loading="lazy"
+            />
+            <img
+              class="reveal"
+              src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=700&q=80"
+              alt="Farm fresh produce spread"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section blog" id="blog">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Latest articles</span>
+            <h2>Healthy living, organic farming, and nutrition notes.</h2>
+          </div>
+          <div class="blog-grid">
+            <article class="blog-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?auto=format&fit=crop&w=800&q=80"
+                alt="Nutrition ingredients"
+                loading="lazy"
+              />
+              <div>
+                <span>Nutrition</span>
+                <h3>How to build a balanced organic pantry</h3>
+                <p>Smart staples that make weekday cooking easier.</p>
+              </div>
+            </article>
+            <article class="blog-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=800&q=80"
+                alt="Organic farming"
+                loading="lazy"
+              />
+              <div>
+                <span>Farming</span>
+                <h3>Why soil health changes food quality</h3>
+                <p>A closer look at regenerative growing methods.</p>
+              </div>
+            </article>
+            <article class="blog-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80"
+                alt="Healthy cooking"
+                loading="lazy"
+              />
+              <div>
+                <span>Lifestyle</span>
+                <h3>Five rituals for a cleaner morning routine</h3>
+                <p>Small habits that make wellness feel natural.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div class="container newsletter__panel reveal">
+          <div>
+            <span class="eyebrow">Join the harvest list</span>
+            <h2>Get fresh offers, recipes, and seasonal boxes.</h2>
+          </div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label class="sr-only" for="newsletterEmail">Email address</label>
+            <input
+              type="email"
+              id="newsletterEmail"
+              placeholder="Enter your email"
+              required
+            />
+            <button class="btn btn--primary ripple" type="submit">
+              Subscribe
+            </button>
+            <p class="form-message" id="newsletterMessage" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section extras" id="extras">
+        <div class="container extras__grid">
+          <div class="pricing reveal">
+            <div class="section-copy">
+              <span class="eyebrow">Organic boxes</span>
+              <h2>Flexible plans for every kitchen.</h2>
+            </div>
+            <div class="pricing-grid">
+              <article>
+                <h3>Solo Fresh</h3>
+                <strong>₹799</strong>
+                <p>Weekly essentials for one.</p>
+                <button class="select-plan" type="button" aria-pressed="false">
+                  Select
+                </button>
+              </article>
+              <article class="featured">
+                <h3>Family Harvest</h3>
+                <strong>₹1,799</strong>
+                <p>Balanced produce and pantry mix.</p>
+                <button class="select-plan" type="button" aria-pressed="false">
+                  Select
+                </button>
+              </article>
+              <article>
+                <h3>Chef Pantry</h3>
+                <strong>₹2,499</strong>
+                <p>Premium ingredients and recipes.</p>
+                <button class="select-plan" type="button" aria-pressed="false">
+                  Select
+                </button>
+              </article>
+            </div>
+            <p
+              class="form-message"
+              id="selectedPlanMessage"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </div>
+          <div class="faq reveal">
+            <span class="eyebrow">FAQ</span>
+            <h2>Good questions, fresh answers.</h2>
+            <div class="accordion">
+              <button class="accordion__trigger">
+                Are all products certified organic?<span>+</span>
+              </button>
+              <div class="accordion__panel">
+                <p>
+                  Most products are certified organic, and every item is clearly
+                  labeled with sourcing and quality details.
+                </p>
+              </div>
+              <button class="accordion__trigger">
+                Can I edit my delivery window?<span>+</span>
+              </button>
+              <div class="accordion__panel">
+                <p>
+                  Yes. You can adjust address, delivery time, and box
+                  preferences before the packing cutoff.
+                </p>
+              </div>
+              <button class="accordion__trigger">
+                Do you use eco-friendly packaging?<span>+</span>
+              </button>
+              <div class="accordion__panel">
+                <p>
+                  We use recyclable, reusable, and compost-conscious materials
+                  wherever the food safety standard allows.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="container contact__grid">
+          <div class="section-copy reveal slide-left">
+            <span class="eyebrow">Contact</span>
+            <h2>Let us help you eat fresher this week.</h2>
+            <p>
+              Questions about deliveries, subscriptions, corporate wellness
+              boxes, or farm partnerships? Send us a note.
+            </p>
+            <div class="contact-list">
+              <a href="tel:+1555019876">+1 (555) 019-876</a>
+              <a href="mailto:hello@organaciousfood.com"
+                >hello@organaciousfood.com</a
+              >
+              <span>88 Green Market Avenue, Portland, OR</span>
+            </div>
+            <div class="socials">
+              <a
+                class="social-link social-link--instagram"
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    fill="none"
+                    stroke="#e1306c"
+                    stroke-width="2"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    fill="none"
+                    stroke="#e1306c"
+                    stroke-width="2"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1.25" fill="#e1306c" />
+                </svg>
+              </a>
+              <a
+                class="social-link social-link--facebook"
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="#1877f2"
+                    d="M13.5 21v-8h2.8l.4-3h-3.2V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.8-.1-1.8-.2-2.7-.2-2.7 0-4.5 1.6-4.5 4.6V10H7v3h2.6v8h3.9z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-link social-link--pinterest"
+                href="https://www.pinterest.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Pinterest"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="#e60023"
+                    d="M12 2a10 10 0 0 0-3.6 19.3c0-.8 0-1.9.2-2.7l1.5-6.5s-.4-.8-.4-1.9c0-1.8 1-3.1 2.3-3.1 1.1 0 1.6.8 1.6 1.8 0 1.1-.7 2.8-1.1 4.3-.3 1.3.6 2.3 1.9 2.3 2.3 0 3.8-2.9 3.8-6.4 0-2.6-1.8-4.6-5-4.6-3.7 0-5.9 2.7-5.9 5.8 0 1 .3 1.8.8 2.3.2.3.3.4.2.7l-.2 1c-.1.3-.3.4-.6.3-1.7-.7-2.5-2.5-2.5-4.6 0-3.4 2.9-7.6 8.6-7.6 4.6 0 7.7 3.3 7.7 6.9 0 4.8-2.6 8.3-6.5 8.3-1.3 0-2.5-.7-3-1.5l-.8 3.3c-.3.9-.8 1.9-1.2 2.6A10 10 0 1 0 12 2z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-link social-link--youtube"
+                href="https://www.youtube.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect
+                    x="2.5"
+                    y="5"
+                    width="19"
+                    height="14"
+                    rx="4"
+                    fill="#ff0033"
+                  />
+                  <path fill="#fff" d="M10 8v8l6-4z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <form
+            class="contact-form reveal slide-right"
+            id="contactForm"
+            novalidate
+          >
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your name"
+              required
+            />
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell us what you need"
+              required
+            ></textarea>
+            <button class="btn btn--primary ripple" type="submit">
+              Send Message
+            </button>
+          </form>
+          <div class="map-placeholder reveal">
+            <iframe
+              title="Google Maps location for Organacious Food at 88 Green Market Avenue, Portland, Oregon"
+              src="https://maps.google.com/maps?q=88%20Green%20Market%20Avenue%2C%20Portland%2C%20OR&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <a class="logo" href="#home"
+            ><img
+              class="logo__icon"
+              src="assets/images/organacious-mark.svg"
+              alt=""
+            /><span><strong>Organacious</strong><small>Food</small></span></a
+          >
+          <p>
+            Premium organic groceries, meals, and wellness boxes delivered with
+            love.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#about">About</a><a href="#products">Products</a
+          ><a href="#recipes">Recipes</a><a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h3>Categories</h3>
+          <a href="#categories">Vegetables</a><a href="#categories">Fruits</a
+          ><a href="#categories">Dairy</a><a href="#categories">Juices</a>
+        </div>
+        <div>
+          <h3>Working Hours</h3>
+          <p>Mon-Sat: 7:00 AM - 9:00 PM</p>
+          <p>Sunday: 8:00 AM - 6:00 PM</p>
+        </div>
+        <div>
+          <h3>Newsletter</h3>
+          <p>Fresh notes for fresh kitchens.</p>
+          <a class="footer-cta" href="#newsletterEmail">Subscribe</a>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <p>&copy; 2026 Organacious Food. All rights reserved.</p>
+        <div class="socials">
+          <a
+            class="social-link social-link--instagram"
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect
+                x="3"
+                y="3"
+                width="18"
+                height="18"
+                rx="5"
+                fill="none"
+                stroke="#e1306c"
+                stroke-width="2"
+              />
+              <circle
+                cx="12"
+                cy="12"
+                r="4"
+                fill="none"
+                stroke="#e1306c"
+                stroke-width="2"
+              />
+              <circle cx="17.5" cy="6.5" r="1.25" fill="#e1306c" />
+            </svg>
+          </a>
+          <a
+            class="social-link social-link--facebook"
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                fill="#1877f2"
+                d="M13.5 21v-8h2.8l.4-3h-3.2V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.8-.1-1.8-.2-2.7-.2-2.7 0-4.5 1.6-4.5 4.6V10H7v3h2.6v8h3.9z"
+              />
+            </svg>
+          </a>
+          <a
+            class="social-link social-link--pinterest"
+            href="https://www.pinterest.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Pinterest"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                fill="#e60023"
+                d="M12 2a10 10 0 0 0-3.6 19.3c0-.8 0-1.9.2-2.7l1.5-6.5s-.4-.8-.4-1.9c0-1.8 1-3.1 2.3-3.1 1.1 0 1.6.8 1.6 1.8 0 1.1-.7 2.8-1.1 4.3-.3 1.3.6 2.3 1.9 2.3 2.3 0 3.8-2.9 3.8-6.4 0-2.6-1.8-4.6-5-4.6-3.7 0-5.9 2.7-5.9 5.8 0 1 .3 1.8.8 2.3.2.3.3.4.2.7l-.2 1c-.1.3-.3.4-.6.3-1.7-.7-2.5-2.5-2.5-4.6 0-3.4 2.9-7.6 8.6-7.6 4.6 0 7.7 3.3 7.7 6.9 0 4.8-2.6 8.3-6.5 8.3-1.3 0-2.5-.7-3-1.5l-.8 3.3c-.3.9-.8 1.9-1.2 2.6A10 10 0 1 0 12 2z"
+              />
+            </svg>
+          </a>
+          <a
+            class="social-link social-link--youtube"
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect
+                x="2.5"
+                y="5"
+                width="19"
+                height="14"
+                rx="4"
+                fill="#ff0033"
+              />
+              <path fill="#fff" d="M10 8v8l6-4z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <aside
+      class="cart-sidebar"
+      id="cartSidebar"
+      aria-label="Shopping cart"
+      aria-hidden="true"
+    >
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="icon-btn" id="cartClose" aria-label="Close cart">
+          ×
+        </button>
+      </div>
+      <div id="cartItems" class="cart-items"><p>Your cart is empty.</p></div>
+      <div class="cart-total">
+        <span>Total</span><strong id="cartTotal">₹0</strong>
+      </div>
+      <a class="btn btn--primary" href="checkout.html">Checkout</a>
+    </aside>
+
+    <div class="search-modal" id="searchModal" aria-hidden="true">
+      <div class="search-box">
+        <button class="icon-btn" id="searchClose" aria-label="Close search">
+          ×
+        </button>
+        <label for="productSearch">Search products and ingredients</label>
+        <input
+          id="productSearch"
+          type="search"
+          placeholder="Try kale, apple, carrots, or milk..."
+          autocomplete="off"
+        />
+        <div id="suggestions" class="suggestions" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="icon-btn" id="lightboxClose" aria-label="Close preview">
+        ×
+      </button>
+      <img alt="Gallery preview" />
+    </div>
+
+    <div class="cookie-banner" id="cookieBanner">
+      <p>
+        We use cookies to improve freshness, personalization, and shopping
+        comfort.
+      </p>
+      <button id="acceptCookies">Accept</button>
+    </div>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      ↑
+    </button>
+    <a
+      class="float-action whatsapp"
+      href="https://web.whatsapp.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path
+          d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8a8.2 8.2 0 1 1 16-3.5Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M8.1 7.7c-.2.5-.5.9-.5 1.5 0 .6.4 1.6 1.5 2.9 1.1 1.3 2.2 2 3.5 2.6.8.3 1.4.3 1.9.2.5-.1 1.4-.6 1.6-1.1.2-.5.2-.9.1-1.1-.1-.2-.3-.3-.6-.4l-1.6-.8c-.2-.1-.4-.1-.6.2l-.7.9c-.2.2-.3.2-.6.1-.4-.2-1.1-.5-1.7-1.1-.5-.5-.9-1.1-1-1.4-.1-.2 0-.4.1-.5l.5-.6c.2-.2.2-.4.1-.6l-.7-1.7c-.1-.3-.3-.4-.5-.4h-.5c-.2 0-.5.1-.7.4Z"
+          fill="currentColor"
+        />
+      </svg>
+    </a>
+    <button
+      class="float-action chat"
+      id="chatButton"
+      aria-label="Open chat support"
+    >
+      Chat
+    </button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/Hello.js"></script>
+  </body>
+</html>

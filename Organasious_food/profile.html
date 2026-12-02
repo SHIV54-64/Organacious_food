@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="View and update your Organacious Food account and delivery details."
+    />
+    <title>My Profile | Organacious Food</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/organacious-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/profile.css" />
+    <script src="assets/js/profile.js" defer></script>
+  </head>
+  <body class="profile-page">
+    <div class="profile-shell">
+      <header class="profile-header">
+        <a class="logo" href="index.html" aria-label="Organacious Food home">
+          <img class="logo__icon" src="assets/images/organacious-mark.svg" alt="" />
+          <span>
+            <strong>Organacious</strong>
+            <small>Food</small>
+          </span>
+        </a>
+        <a class="profile-back" href="index.html">← Back to the store</a>
+      </header>
+
+      <main class="profile-main">
+        <div class="profile-heading">
+          <span class="eyebrow">Your Organacious account</span>
+          <h1>My profile</h1>
+          <p>Keep your contact and delivery details up to date.</p>
+        </div>
+
+        <section class="profile-card" aria-labelledby="profileTitle">
+          <div class="profile-card-heading">
+            <span class="profile-mark" id="profileMark" aria-hidden="true">OF</span>
+            <div>
+              <h2 id="profileTitle">Personal details</h2>
+              <p>These details are used for your account and checkout.</p>
+            </div>
+          </div>
+
+          <form id="profileForm">
+            <div class="profile-fields">
+              <label>
+                Full name
+                <input
+                  name="fullName"
+                  type="text"
+                  autocomplete="name"
+                  maxlength="80"
+                  required
+                />
+              </label>
+              <label>
+                Email address
+                <input
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  maxlength="254"
+                  required
+                />
+                <small>
+                  Changing your email changes the address used for future logins.
+                </small>
+              </label>
+              <label class="profile-field-full">
+                Mobile number
+                <input
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="+91 98765 43210"
+                  pattern="(?:\+91[\s\-]?)?[6-9](?:[\s\-]?[0-9]){9}"
+                  maxlength="20"
+                />
+              </label>
+            </div>
+
+            <div class="profile-address-heading">
+              <h3>Default delivery address</h3>
+              <p>Save an address to prefill it at checkout. All fields are optional.</p>
+            </div>
+            <div class="profile-fields">
+              <label class="profile-field-full">
+                Street address
+                <input
+                  name="addressLine"
+                  type="text"
+                  autocomplete="address-line1"
+                  maxlength="200"
+                />
+              </label>
+              <label class="profile-field-full">
+                Apartment, suite, etc.
+                <input
+                  name="apartment"
+                  type="text"
+                  autocomplete="address-line2"
+                  maxlength="100"
+                />
+              </label>
+              <label>
+                City
+                <input
+                  name="city"
+                  type="text"
+                  autocomplete="address-level2"
+                  maxlength="80"
+                />
+              </label>
+              <label>
+                State
+                <input
+                  name="region"
+                  type="text"
+                  autocomplete="address-level1"
+                  maxlength="80"
+                />
+              </label>
+              <label class="profile-field-full">
+                PIN code
+                <input
+                  name="postalCode"
+                  type="text"
+                  inputmode="numeric"
+                  autocomplete="postal-code"
+                  pattern="[1-9][0-9]{5}"
+                  maxlength="6"
+                />
+              </label>
+            </div>
+
+            <p id="profileMessage" class="profile-message" role="status" aria-live="polite"></p>
+            <div class="profile-actions">
+              <button id="saveProfile" class="btn btn--primary" type="submit" disabled>
+                Save changes
+              </button>
+              <a class="profile-cancel" href="index.html">Cancel</a>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <footer class="profile-footer">
+        <span>Organacious Food</span>
+        <span>Your details stay with your Organacious account.</span>
+      </footer>
+    </div>
+  </body>
+</html>
